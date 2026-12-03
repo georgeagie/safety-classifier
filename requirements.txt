@@ -1,12 +1,15 @@
+# Simulation scripts (*.py)
 jax
-jaxlib
 dynamaxsys
 cbfax
 qpax
 numpy
 matplotlib
-equinox
-PyQt5
-pandas
-tqdm
 pillow
+# Qt window backend for single_sim_playground.py and single_sim_double_integrator.py
+PyQt5
+
+# Notebook (safety_classifier.ipynb)
+torch
+scikit-learn
+seaborn
